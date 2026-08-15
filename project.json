@@ -1,0 +1,7 @@
+{
+  "name": "web-client-tool",
+  "title": "Web Client Tool",
+  "kind": "web",
+  "index": 234,
+  "description": "A functional browser based web client tool project with interactive inputs and visible calculated results."
+}
